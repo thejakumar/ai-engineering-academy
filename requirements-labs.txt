@@ -1,0 +1,4 @@
+numpy>=1.26,<3
+scikit-learn>=1.4,<2
+# Module 18 additionally needs torch>=2.2,<3 (install separately for your platform).
+# Optional Day 16 semantic file search: sentence-transformers (downloads model weights).
