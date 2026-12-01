@@ -1,0 +1,16 @@
+export function dot(a:number[],b:number[]):number;
+export function cosine(a:number[],b:number[]):number;
+export function softmax(a:number[],t?:number):number[];
+export function sigmoid(x:number):number;
+export const trainingData:number[][];
+export function trainStep(w:number[],b:number,lr:number):{w:number[],b:number,loss:number,dw:number[],db:number};
+export function tokenize(text:string):string[];
+export function bow(texts:string[]):{vocab:string[],vectors:number[][]};
+export function chunkText(text:string,size:number,overlap:number):{text:string,start:number,end:number}[];
+export function retrieve(text:string,query:string,size:number,overlap:number,k:number):{text:string,start:number,end:number,score:number,index:number}[];
+export function attention(text:string,temperature?:number,causal?:boolean):{tokens:string[],X:number[][],Q:number[][],K:number[][],V:number[][],scores:number[][],weights:number[][],output:number[][]};
+export function validateProgress(v:unknown):any;
+export const reviewTraining:string[][];
+export type ReviewArtifact={labels:string[],vocab:string[],counts:Record<string,Record<string,number>>,docs:Record<string,number>,total:number,version:string};
+export function fitReviews(rows?:string[][]):ReviewArtifact;
+export function predictReview(model:ReviewArtifact,text:string):{label:string,reason?:string,words:string[],scores:Record<string,number>};

@@ -1,0 +1,11 @@
+import {useEffect,useState} from 'react';
+import {validateProgress} from './engine.mjs';
+export type QuizResult={day:number,correct:number,total:number,skill:string,date:string};
+export type Job={id:string,company:string,role:string,url:string,status:string,sponsorship:string,notes:string};
+export type Progress={schema:1,completed:number[],notes:Record<string,string>,quiz:QuizResult[],bookmarks:number[],minutes:number,activity:string[],milestones:string[],jobs:Job[],interviews:{question:string,answer:string,date:string}[],cards?:Record<string,{due:number,interval:number}>,checks?:string[],theme?:string};
+export const fresh=():Progress=>({schema:1,completed:[],notes:{},quiz:[],bookmarks:[],minutes:0,activity:[],milestones:[],jobs:[],interviews:[],cards:{},checks:[],theme:'light'});
+export const today=()=>new Date().toLocaleDateString('en-CA');
+export function useProgress(){const [error,setError]=useState(''),[state,setState]=useState<Progress>(()=>{try{const s=localStorage.getItem('academy-accelerator-v1');return s?validateProgress(JSON.parse(s)):fresh()}catch{return fresh()}});useEffect(()=>{try{localStorage.setItem('academy-accelerator-v1',JSON.stringify(state))}catch{setError('Browser storage is unavailable. Export your progress before closing this page.')}},[state]);function update(fn:(p:Progress)=>Progress){setState(p=>{const next=fn(p);return {...next,activity:[...new Set([...next.activity,today()])]}})}return {state,update,error,setError,setState}}
+export function download(name:string,content:string,type='application/json'){const url=URL.createObjectURL(new Blob([content],{type}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+export function assessedSkills(p:Progress){const out:Record<string,{correct:number,total:number}>={};const best:Record<string,QuizResult>={};for(const q of p.quiz){const id=q.day+q.skill;if(!best[id]||q.correct/q.total>best[id].correct/best[id].total)best[id]=q}for(const q of Object.values(best)){out[q.skill]??={correct:0,total:0};out[q.skill].correct+=q.correct;out[q.skill].total+=q.total}return out}
+export function streak(activity:string[]){const a=new Set(activity);let n=0,d=new Date();if(!a.has(today()))d.setDate(d.getDate()-1);while(a.has(d.toLocaleDateString('en-CA'))){n++;d.setDate(d.getDate()-1)}return n}
