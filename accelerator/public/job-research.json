@@ -1,0 +1,566 @@
+{
+  "asOf": "2026-11-30",
+  "method": "Convenience sample of 31 readable public employer ATS postings accessed on November 30, 2026. Counts are case-insensitive keyword mentions in the retrieved passages, which may be incomplete and include company background or preferred skills. They are lower-bound observations, not required-skill frequencies, hiring probabilities or a representative labor-market estimate. Multiple roles at one employer are separate postings. Unreadable ATS pages were excluded. Recheck active status, geography and H-1B transfer support individually.",
+  "jobs": [
+    {
+      "title": "Job Application for Field Engineer, AI Labs at Turing",
+      "url": "https://job-boards.greenhouse.io/turing/jobs/5985543004",
+      "ref": "turn377936157view5",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "Agents",
+        "Evaluation",
+        "Cloud",
+        "Deployment",
+        "FineTuning",
+        "SQL"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "New York, New York, United States; San Francisco, California, United States; Seattle, Washington, United States"
+    },
+    {
+      "title": "Job Application for Applied AI Engineer, Beneficial Deployments (Lab Automation) at Anthropic",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008",
+      "ref": "turn377936157view13",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Agents",
+        "Evaluation",
+        "Deployment"
+      ],
+      "sponsorship": "Employer states sponsorship; role/candidate constraints apply",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "For roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records o"
+    },
+    {
+      "title": "Job Application for AI Engineer - Data and Evals at Glean",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746908005",
+      "ref": "turn585481218view1",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Agents",
+        "Evaluation",
+        "Security",
+        "FineTuning"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "San Francisco Bay Area"
+    },
+    {
+      "title": "Job Application for Senior/Staff Applied AI Engineer - Enterprise AI Solutions at Snorkel AI",
+      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6204368004",
+      "ref": "turn585481218view2",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "RAG",
+        "Agents",
+        "Evaluation",
+        "Deployment",
+        "FineTuning"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)"
+    },
+    {
+      "title": "Job Application for GTM AI Engineer at LaunchDarkly",
+      "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/8217232003",
+      "ref": "turn585481218view3",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "TypeScript",
+        "RAG",
+        "Agents",
+        "Evaluation",
+        "Security",
+        "SQL"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "Remote - US"
+    },
+    {
+      "title": "Software Engineer \u2013 Machine Learning at Figma",
+      "url": "https://job-boards.greenhouse.io/figma/jobs/5551532004",
+      "ref": "turn585481218view4",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "RAG",
+        "Evaluation",
+        "Deployment"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States"
+    },
+    {
+      "title": "Job Application for BioMedical AI Research Engineer at Xaira Therapeutics",
+      "url": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5005200007",
+      "ref": "turn585481218view6",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "RAG",
+        "Agents",
+        "Evaluation",
+        "Security",
+        "Deployment",
+        "FineTuning"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "South San Francisco, California, United States"
+    },
+    {
+      "title": "Job Application for Applied AI Engineer, Enterprise at Anthropic",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5057647008",
+      "ref": "turn585481218view16",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "TypeScript",
+        "Agents",
+        "Evaluation",
+        "Deployment",
+        "MCP"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "San Francisco, CA | New York City, NY"
+    },
+    {
+      "title": "Job Application for Applied AI Engineer, Commercial at Anthropic",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5483945008",
+      "ref": "turn437369907view0",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Agents",
+        "Evaluation",
+        "Security",
+        "MCP"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "San Francisco, CA"
+    },
+    {
+      "title": "Job Application for Forward Deployed AI Engineer at Turing",
+      "url": "https://job-boards.greenhouse.io/turing/jobs/6192730004",
+      "ref": "turn437369907view1",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "RAG",
+        "Agents",
+        "Evaluation",
+        "Security",
+        "Deployment"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "New York, New York, United States"
+    },
+    {
+      "title": "Senior AI/LLM Engineer at Censys",
+      "url": "https://job-boards.greenhouse.io/censys/jobs/8731018002",
+      "ref": "turn437369907view2",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "RAG",
+        "Evaluation",
+        "Security",
+        "Deployment",
+        "FineTuning"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "Remote (US/Canada)"
+    },
+    {
+      "title": "Job Application for Applied AI Engineer II at Tanium",
+      "url": "https://job-boards.greenhouse.io/tanium/jobs/8335147",
+      "ref": "turn437369907view3",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "Agents",
+        "Cloud",
+        "Security",
+        "Deployment",
+        "FineTuning"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "Addison, TX (Hybrid); Durham, NC (Hybrid)"
+    },
+    {
+      "title": "Backend Engineer (Python), AI Engineering: Agent Foundations at GitLab",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8704363002",
+      "ref": "turn437369907view4",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "Agents",
+        "Evaluation",
+        "Security"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "Remote, Canada; Remote, Poland; Remote, United Kingdom"
+    },
+    {
+      "title": "Job Application for Applied AI Engineer at Bandwidth",
+      "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8285488",
+      "ref": "turn437369907view5",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "TypeScript",
+        "RAG",
+        "Deployment"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "Raleigh, NC"
+    },
+    {
+      "title": "Job Application for Mid Level AI Engineer at Capco",
+      "url": "https://job-boards.greenhouse.io/capco/jobs/8178266",
+      "ref": "turn437369907view6",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "TypeScript",
+        "RAG",
+        "Agents",
+        "Evaluation",
+        "Cloud",
+        "Deployment",
+        "MCP"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": ""
+    },
+    {
+      "title": "Job Application for AI Engineer (US-Based / Part-Time) at Implicit",
+      "url": "https://job-boards.greenhouse.io/implicit/jobs/8039713",
+      "ref": "turn437369907view7",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "RAG",
+        "Agents",
+        "Evaluation",
+        "Security",
+        "Deployment"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "Remote / US-Based"
+    },
+    {
+      "title": "Job Application for AI Engineer - US at ScaleOps",
+      "url": "https://job-boards.greenhouse.io/scaleops/jobs/4999682101",
+      "ref": "turn437369907view8",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "RAG",
+        "Agents",
+        "Evaluation",
+        "Cloud",
+        "MCP"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "United States - Remote"
+    },
+    {
+      "title": "Job Application for AI Engineer at Vatic Labs",
+      "url": "https://job-boards.greenhouse.io/vaticlabs/jobs/5414236",
+      "ref": "turn234642117view0",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "Evaluation",
+        "Cloud"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "New York"
+    },
+    {
+      "title": "Job Application for AI Engineer at MONTICELLOAM",
+      "url": "https://job-boards.greenhouse.io/monticelloam/jobs/4113639009",
+      "ref": "turn234642117view1",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "RAG",
+        "Agents",
+        "Cloud",
+        "Deployment",
+        "SQL"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "New York"
+    },
+    {
+      "title": "Job Application for AI Engineer - Quality and Post-Training at Glean",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746915005",
+      "ref": "turn234642117view2",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Agents",
+        "Security",
+        "FineTuning"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "San Francisco Bay Area"
+    },
+    {
+      "title": "Job Application for AI Engineer (Junior/Senior) at Schonfeld",
+      "url": "https://job-boards.greenhouse.io/schonfeld/jobs/7843962",
+      "ref": "turn234642117view3",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Agents",
+        "Evaluation",
+        "Deployment",
+        "MCP"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "New York, New York, United States"
+    },
+    {
+      "title": "Job Application for Sr. AI Engineer at 6sense",
+      "url": "https://job-boards.greenhouse.io/6sense/jobs/8257108",
+      "ref": "turn234642117view4",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "Agents",
+        "Evaluation",
+        "Security",
+        "MCP"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "San Francisco, California, United States"
+    },
+    {
+      "title": "Job Application for AI Engineer at Impiricus",
+      "url": "https://job-boards.greenhouse.io/impiricus/jobs/5427769008",
+      "ref": "turn234642117view5",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Evaluation",
+        "Security",
+        "Deployment"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "New York, NY, Atlanta, GA, or Remote, USA"
+    },
+    {
+      "title": "Job Application for Forward Deployed AI Engineer at Indicium AI",
+      "url": "https://job-boards.greenhouse.io/indiciumai/jobs/4944657101",
+      "ref": "turn234642117view6",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "RAG",
+        "Agents",
+        "Evaluation",
+        "Deployment",
+        "MCP"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "New York, NY"
+    },
+    {
+      "title": "Job Application for Applied AI Engineer, Startups (Physical AI) at Anthropic",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008",
+      "ref": "turn234642117view7",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Agents",
+        "Evaluation"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "San Francisco, CA"
+    },
+    {
+      "title": "Job Application for Applied AI Engineer at CHAOS Industries",
+      "url": "https://job-boards.greenhouse.io/chaosindustries/jobs/5237013007",
+      "ref": "turn234642117view8",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Deployment"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "San Francisco, California, United States"
+    },
+    {
+      "title": "Job Application for AI/ML Engineer \u2014 Generative AI Mission Systems at Rackner",
+      "url": "https://job-boards.greenhouse.io/rackner/jobs/4717776005",
+      "ref": "turn234642117view10",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "RAG",
+        "Agents",
+        "Evaluation",
+        "Security"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "Citizenship/clearance language found \u2014 verify; exclude if required",
+      "location": "Remote"
+    },
+    {
+      "title": "Job Application for Senior AI Delivery Engineer (Remote) at Myriad360",
+      "url": "https://job-boards.greenhouse.io/myriad360/jobs/8922045002",
+      "ref": "turn234642117view11",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "RAG",
+        "Agents",
+        "Evaluation",
+        "Cloud",
+        "Security"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "# Senior AI Delivery Engineer (Remote)"
+    },
+    {
+      "title": "Job Application for Senior AI Engineer at Twin Health",
+      "url": "https://job-boards.greenhouse.io/twinhealth/jobs/5655780004",
+      "ref": "turn234642117view12",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "Remote, USA"
+    },
+    {
+      "title": "Job Application for Senior AI Product Engineer, Backend at Arize AI",
+      "url": "https://job-boards.greenhouse.io/arizeai/jobs/5396396004",
+      "ref": "turn234642117view13",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "Python",
+        "TypeScript",
+        "Agents",
+        "Evaluation"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "Remote (United States)"
+    },
+    {
+      "title": "Job Application for Senior AI Platform and Harness Engineer at LTS",
+      "url": "https://job-boards.greenhouse.io/lts/jobs/4337509009",
+      "ref": "turn234642117view14",
+      "verifiedDate": "2026-11-30",
+      "status": "Readable posting accessed; the retrieved passages may be partial. Recheck vacancy and eligibility.",
+      "skills": [
+        "RAG",
+        "Agents",
+        "Evaluation",
+        "Cloud",
+        "Security",
+        "Deployment",
+        "FineTuning"
+      ],
+      "sponsorship": "Unknown \u2014 confirm H-1B transfer support with recruiter",
+      "eligibility": "No automatic eligibility conclusion",
+      "location": "United States - Remote"
+    }
+  ],
+  "counts": [
+    {
+      "skill": "Evaluation",
+      "count": 25
+    },
+    {
+      "skill": "Agents",
+      "count": 24
+    },
+    {
+      "skill": "Deployment",
+      "count": 18
+    },
+    {
+      "skill": "Python",
+      "count": 15
+    },
+    {
+      "skill": "RAG",
+      "count": 15
+    },
+    {
+      "skill": "Security",
+      "count": 15
+    },
+    {
+      "skill": "Cloud",
+      "count": 8
+    },
+    {
+      "skill": "FineTuning",
+      "count": 8
+    },
+    {
+      "skill": "MCP",
+      "count": 7
+    },
+    {
+      "skill": "TypeScript",
+      "count": 5
+    },
+    {
+      "skill": "SQL",
+      "count": 3
+    }
+  ]
+}
